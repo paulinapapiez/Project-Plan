@@ -1,60 +1,68 @@
-# Harmonogram projektu – Zarządzanie Projektami (MS Project)
+Project Schedule – Project Management (MS Project)
+📌 Project Overview
 
-## 📌 Opis projektu
-Celem projektu było zaplanowanie kompletnego przedsięwzięcia z wykorzystaniem
-narzędzia **Microsoft Project**, ze szczególnym naciskiem na harmonogramowanie,
-zależności zadań oraz organizację pracy zespołu projektowego.
+The objective of this project was to plan and structure a complete initiative using Microsoft Project, with a strong focus on scheduling, task dependencies, and team organization.
 
-Repozytorium zawiera plik projektu prezentujący pełny plan realizacji
-projektu od fazy inicjacji do zakończenia.
+The repository contains the project file presenting a full implementation plan from initiation to project closure.
 
----
+🧩 Project Structure
 
-## 🧩 Struktura projektu
-Projekt został podzielony na logiczne etapy, m.in.:
-- **Inicjacja i analiza**
-- **Projektowanie (UX/UI)**
-- **Programowanie i treści**
-- **Testowanie**
-- **Wdrożenie i zakończenie projektu**
+The project was divided into logical phases, including:
 
-Każdy etap zawiera:
-- zdefiniowane zadania
-- czas trwania
-- daty rozpoczęcia i zakończenia
-- zależności pomiędzy zadaniami (poprzedniki)
-- przypisane role w zespole projektowym
+Initiation and Analysis
 
----
+Design (UX/UI)
 
-## 👥 Role w projekcie
-W projekcie uwzględniono podział ról, m.in.:
-- Kierownik projektu
-- Programista
-- Grafik
-- Tester
-- Marketingowiec
+Development and Content Creation
 
-Role zostały przypisane do konkretnych zadań zgodnie z zakresem odpowiedzialności.
+Testing
 
----
+Deployment and Project Closure
 
-## 🛠 Narzędzia
-- Microsoft Project
-- 
----
+Each phase includes:
 
-## 💼 Kompetencje prezentowane w projekcie
-Projekt demonstruje umiejętności:
-- planowania i harmonogramowania projektów
-- tworzenia struktury podziału pracy (WBS)
-- analizy zależności między zadaniami
-- organizacji pracy zespołowej
-- logicznego myślenia i pracy z dokumentacją projektową
-- obsługi narzędzi do zarządzania projektami
+defined tasks
 
----
+task duration
 
-**Paulina**  
-Studentka Informatyki  
-Projekt zespołowy wykonany w celach edukacyjnych i rekrutacyjnych.
+start and end dates
+
+task dependencies (predecessors)
+
+assigned project team roles
+
+👥 Project Roles
+
+The project includes clearly defined roles, such as:
+
+Project Manager
+
+Developer
+
+Graphic Designer
+
+Tester
+
+Marketing Specialist
+
+Roles were assigned to specific tasks according to their scope of responsibility.
+
+🛠 Tools
+
+Microsoft Project
+
+💼 Skills Demonstrated
+
+This project demonstrates the following competencies:
+
+Project planning and scheduling
+
+Work Breakdown Structure (WBS) development
+
+Task dependency analysis
+
+Team coordination and task allocation
+
+Logical thinking and project documentation management
+
+Proficiency in project management tools
